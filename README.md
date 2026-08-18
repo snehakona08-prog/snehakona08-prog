@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Sneharika Kona 👋</h1>
+<h1 align="center">Hi 👋, I'm Sneharika Kona</h1>
 <h3 align="center">Full Stack Developer (MERN) | Building AI-powered web apps</h3>
 
 <p align="center">
