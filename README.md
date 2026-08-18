@@ -58,7 +58,6 @@ Analytics dashboard tracking 500+ keywords across multiple domains. Automated ra
 **[AI Resume Analyzer & ATS Score Checker](#)** — React, Node.js, OpenAI API, PDF Parsing
 AI-powered resume scoring tool with 90%+ text extraction accuracy across 200+ resumes tested. Cuts resume review time from ~15 minutes to under 1 minute.
 
-*(Replace the `#` links above with your actual repo URLs once pinned.)*
 
 ### 📫 Reach Me
 
